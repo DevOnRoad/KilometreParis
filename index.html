@@ -154,6 +154,36 @@ body {
   font-weight: 700;
 }
 
+/* HERO · CALENDRIER 2027 */
+.hero-cal {
+  position: relative;
+  background: var(--jaune);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-decoration: none;
+  padding: 4rem 2rem;
+}
+.hc-page {
+  position: absolute;
+  height: auto;
+  box-shadow: 0 30px 60px rgba(34,36,95,0.28), 0 4px 14px rgba(34,36,95,0.18);
+  transition: transform 0.6s cubic-bezier(.2,.7,.2,1);
+}
+.hc-c { position: relative; width: min(44%, 340px); transform: rotate(2deg); z-index: 3; }
+.hc-l { width: min(34%, 270px); left: 6%; top: 50%; transform: translateY(-58%) rotate(-9deg); z-index: 1; }
+.hc-r { width: min(34%, 270px); right: 6%; top: 50%; transform: translateY(-42%) rotate(8deg); z-index: 2; }
+.hero-cal:hover .hc-c { transform: rotate(0) scale(1.02); }
+.hero-cal:hover .hc-l { transform: translateY(-58%) rotate(-12deg); }
+.hero-cal:hover .hc-r { transform: translateY(-42%) rotate(11deg); }
+.hc-tag {
+  position: absolute; right: 2rem; bottom: 2rem; z-index: 4;
+  background: var(--bleu); color: var(--blanc);
+  font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 700;
+  padding: 0.8rem 1.2rem;
+}
+
 /* MARQUEE */
 .marquee-bar {
   background: var(--bleu);
@@ -738,6 +768,10 @@ body {
   .hero-left { padding: 3rem 1.5rem; }
   .hero-right { height: 60vw; min-height: 260px; }
   .hero-quote { margin: 1.2rem; padding: 1.2rem; }
+  .hero-cal { height: 92vw; min-height: 340px; padding: 2rem 1rem; }
+  .hc-c { width: 46%; }
+  .hc-l, .hc-r { width: 34%; }
+  .hc-tag { right: 1rem; bottom: 1rem; }
 
   .section-about { grid-template-columns: 1fr; }
   .about-visual { padding: 3rem 1.5rem; min-height: 300px; }
@@ -777,6 +811,31 @@ body {
 <body>
 <script src="navbar.js"></script>
 
+<!-- HERO · TEASING CALENDRIER 2027 (l'ancien hero « Fashion as a Journey » est conservé juste en dessous, en commentaire : pour le remettre, supprimer ce bloc et décommenter l'ancien) -->
+<section class="hero hero-cal-sec">
+  <div class="hero-left">
+    <p class="hero-label">New · The 2027 Calendar</p>
+    <h1 class="hero-title">
+      Our gift?<br>
+      <em>A calendar.</em>
+    </h1>
+    <p class="hero-sub">
+      Henri, the most handsome muse, gifts us his body and a basket. Twelve months, twelve baskets, 46 fashion weeks around the world — the calendar of the international fashion victim.
+    </p>
+    <div class="hero-actions">
+      <a href="calendar/Kilometre_Paris_Calendar_2027_A4.pdf" class="btn-primary" download onclick="try{gtag('event','calendar_download',{link_id:'home_hero'})}catch(e){}">Download it free</a>
+      <a href="calendar-2027" class="btn-outline">Flip through</a>
+    </div>
+  </div>
+  <a class="hero-cal" href="calendar-2027" aria-label="Discover the Kilometre Paris 2027 calendar">
+    <img class="hc-page hc-l" src="calendar/p-07.jpg" alt="" loading="lazy">
+    <img class="hc-page hc-r" src="calendar/p-11.jpg" alt="" loading="lazy">
+    <img class="hc-page hc-c" src="calendar/p-01.jpg" alt="Kilometre Paris calendar 2027 — cover" width="910" height="1287">
+    <span class="hc-tag">Free · A4 · PDF</span>
+  </a>
+</section>
+
+<!-- ANCIEN HERO (« Fashion as a Journey ») — mis de côté
 <section class="hero">
   <div class="hero-left">
     <p class="hero-label">Paris · Since 2015</p>
@@ -800,6 +859,7 @@ body {
     </div>
   </div>
 </section>
+-->
 
 <div class="marquee-bar" aria-hidden="true">
   <div class="marquee-inner">
