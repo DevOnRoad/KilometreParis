@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NL69ZMS77E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NL69ZMS77E');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 2027 Calendar · Kilometre Paris</title>
+<meta name="description" content="Our gift: a calendar. Henri, the most handsome muse, gifts us his body and a basket. The 2027 calendar of the international fashion victim — 46 fashion weeks around the world. Free A4 download.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The 2027 Calendar · Kilometre Paris">
+<meta property="og:description" content="Henri, 12 baskets, 46 fashion weeks. The calendar of the international fashion victim — free to download.">
+<meta property="og:image" content="https://travelwithkilometreparis.com/calendar/p-01.jpg">
+<meta property="og:url" content="https://travelwithkilometreparis.com/calendar-2027">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://travelwithkilometreparis.com/calendar-2027">
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  try{
+    var l=localStorage.getItem('kmp-lang')||(navigator.language||'en').slice(0,2);
+    d.lang=(l==='fr')?'fr':'en';
+  }catch(e){}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,900;1,900&family=Barlow:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#B82928;
+  --orange:#E2381A;           /* le rouge « 2027 » du calendrier */
+  --blue:#2F3E86;
+  --navy:#22245F;
+  --sun:#FFF8BD;
+  --ink:#171717;
+  --paper:#F7F5EE;
+  --gut:clamp(1.25rem,5vw,3.5rem)
+}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,sans-serif;background:#fff;color:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* langue FR / EN */
+html[lang="fr"] .en{display:none!important}
+html:not([lang="fr"]) .fr{display:none!important}
+
+.lang-switcher{
+  position:fixed;top:calc(72px + 1rem);right:2rem;z-index:1010;display:flex;gap:8px;
+  background:rgba(255,255,255,.92);border:1px solid var(--blue);
+  border-radius:999px;padding:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)
+}
+.lang-btn{
+  min-width:36px;height:36px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--ink);
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font:700 .68rem "Barlow Condensed",sans-serif;letter-spacing:.18em;padding:0 .7rem;
+  transition:background .2s,color .2s
+}
+.lang-btn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.lang-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:900px){.lang-switcher{top:calc(72px + .75rem);right:1rem;padding:4px}.lang-btn{min-width:32px;height:32px}}
+
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gut)}
+.kicker{display:flex;align-items:center;gap:.9rem;font:700 .66rem "Barlow Condensed",sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--ink)}
+.kicker:before{content:"";width:34px;height:1px;background:var(--red)}
+.sec-title{font:900 clamp(2.6rem,6.4vw,6rem)/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.025em;color:var(--blue);margin-top:1.1rem}
+.sec-title em{font-style:italic;color:var(--blue)}
+.copy{font-size:clamp(1rem,1.2vw,1.12rem);line-height:1.75;color:rgba(23,23,23,.78);font-weight:300;max-width:34rem}
+.copy b{font-weight:700;color:var(--ink)}
+.copy+.copy{margin-top:1.1rem}
+
+.btn{
+  display:inline-flex;align-items:center;gap:.8rem;cursor:pointer;text-decoration:none;
+  font:700 .78rem "Barlow Condensed",sans-serif;letter-spacing:.3em;text-transform:uppercase;
+  padding:1.15rem 1.9rem;border:1px solid var(--blue);color:var(--blue);background:transparent;
+  transition:background .2s,color .2s,border-color .2s,transform .2s
+}
+.btn:hover{background:var(--blue);color:#fff}
+.btn.solid{background:var(--blue);color:#fff}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn svg{width:16px;height:16px;flex:none}
+
+/* reveal */
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .rv.visible{opacity:1;transform:none}
+
+/* ───────── HERO ───────── */
+.hero{background:var(--sun);position:relative;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,5rem);align-items:center;
+  min-height:calc(100vh - 72px);padding-block:clamp(3rem,7vw,6rem)}
+.hero h1{font:900 clamp(2.6rem,6vw,5.6rem)/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.02em;color:var(--navy);margin-top:1.4rem}
+.hero h1 .yr{display:block;font-size:2.1em;line-height:.8;color:var(--orange);letter-spacing:-.04em;margin-bottom:.12em}
+.hero .lede{margin-top:1.8rem;font-family:"DM Serif Display",serif;font-style:italic;font-size:clamp(1.2rem,1.9vw,1.7rem);line-height:1.35;color:var(--navy);max-width:30rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.4rem}
+.hero .btn{border-color:var(--navy);color:var(--navy)}
+.hero .btn:hover{background:var(--navy);color:#fff}
+.hero .btn.solid{background:var(--navy);color:#fff}
+.hero .btn.solid:hover{background:var(--orange);border-color:var(--orange)}
+.hero .kicker{color:var(--navy)}
+.hero .kicker:before{background:var(--orange)}
+.cover{position:relative;justify-self:center;width:min(100%,460px);transform:rotate(2.2deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cover:hover{transform:rotate(0) scale(1.015)}
+.cover img{width:100%;height:auto;box-shadow:0 40px 80px rgba(34,36,95,.35),0 6px 18px rgba(34,36,95,.2)}
+.cover .tag{position:absolute;left:-1.4rem;bottom:2.2rem;background:var(--navy);color:#fff;padding:.7rem 1.1rem;font:700 .64rem "Barlow Condensed",sans-serif;letter-spacing:.3em;text-transform:uppercase;transform:rotate(-4deg)}
+.scroll-cue{position:absolute;left:var(--gut);bottom:1.6rem;font:700 .6rem "Barlow Condensed",sans-serif;letter-spacing:.4em;text-transform:uppercase;color:var(--navy);opacity:.7}
+@media(max-width:900px){
+  .hero-in{grid-template-columns:1fr;min-height:0}
+  .cover{width:min(78%,360px);order:-1;margin-top:1rem}
+  .cover .tag{left:-.4rem}
+  .scroll-cue{display:none}
+}
+
+/* ───────── CADEAU ───────── */
+.gift{padding-block:clamp(5rem,11vw,9rem)}
+.gift-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.gift .quote{margin-top:2.2rem;font:900 clamp(1.5rem,2.6vw,2.4rem)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;font-style:italic;color:var(--ink);padding-left:1.2rem;border-left:3px solid var(--red);max-width:30rem}
+.collage{position:relative;height:clamp(380px,46vw,600px)}
+.collage figure{position:absolute;width:44%;box-shadow:0 24px 50px rgba(23,23,23,.25);background:#fff;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.collage figure img{width:100%;height:auto}
+.collage figure:nth-child(1){left:0;top:8%;transform:rotate(-5deg)}
+.collage figure:nth-child(2){left:28%;top:0;transform:rotate(2deg);z-index:2}
+.collage figure:nth-child(3){right:0;top:14%;transform:rotate(6deg)}
+.collage figure:hover{transform:rotate(0) scale(1.05);z-index:5}
+@media(max-width:900px){.gift-in{grid-template-columns:1fr}.collage{height:clamp(300px,92vw,460px)}}
+
+/* ───────── FEUILLETER ───────── */
+.flip{background:var(--paper);padding-block:clamp(4.5rem,10vw,8rem)}
+.flip-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:clamp(2rem,4vw,3.4rem)}
+.stats{display:flex;gap:clamp(1.5rem,4vw,3.5rem)}
+.stat b{display:block;font:900 clamp(2.6rem,5vw,4.4rem)/.9 "Barlow Condensed",sans-serif;color:var(--orange)}
+.stat span{display:block;margin-top:.4rem;font:700 .6rem "Barlow Condensed",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:rgba(23,23,23,.65)}
+.viewer{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;gap:.6rem}
+.page{position:relative;width:min(100%,430px);aspect-ratio:210/297;background:#fff;box-shadow:0 30px 60px rgba(34,36,95,.25);touch-action:pan-y}
+.page img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .45s ease}
+.page img.on{opacity:1}
+.arrow{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--blue);background:#fff;color:var(--blue);font-size:1.2rem;cursor:pointer;transition:background .2s,color .2s}
+.arrow:hover{background:var(--blue);color:#fff}
+.arrow:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.info .m-name{font:900 clamp(3rem,7vw,6.4rem)/.85 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.03em;color:var(--blue)}
+.info .m-sub{margin-top:1rem;font:700 .64rem "Barlow Condensed",sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--red)}
+.fw-list{list-style:none;margin-top:1.4rem;border-top:1px solid rgba(47,62,134,.2)}
+.fw-list li{display:flex;align-items:baseline;gap:1rem;padding:.8rem 0;border-bottom:1px solid rgba(47,62,134,.2);font:700 1.15rem "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.fw-list li i{font:700 .6rem "Barlow Condensed",sans-serif;letter-spacing:.2em;color:var(--red);font-style:normal;width:1.8rem;flex:none}
+.fw-list li.off{color:var(--orange)}
+.fw-note{margin-top:1.2rem;font-family:"DM Serif Display",serif;font-style:italic;font-size:1.05rem;color:var(--blue);min-height:1.5em}
+.thumbs{display:flex;gap:.5rem;margin-top:clamp(2rem,4vw,3rem);overflow-x:auto;padding-bottom:.6rem;scrollbar-width:thin}
+.thumbs button{flex:none;width:56px;padding:0;border:2px solid transparent;background:#fff;cursor:pointer;opacity:.55;transition:opacity .2s,border-color .2s,transform .2s}
+.thumbs button img{width:100%;height:auto}
+.thumbs button:hover{opacity:1}
+.thumbs button.on{opacity:1;border-color:var(--orange);transform:translateY(-4px)}
+.thumbs button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:900px){.viewer{grid-template-columns:1fr}.info{order:2}}
+
+/* ───────── MARQUEE ───────── */
+.marq{background:var(--navy);color:#fff;overflow:hidden;padding-block:1.5rem;white-space:nowrap}
+.marq-in{display:inline-flex;animation:marq 70s linear infinite}
+.marq:hover .marq-in{animation-play-state:paused}
+.marq-in span{font:900 clamp(1.5rem,3vw,2.4rem)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;padding-inline:1.4rem}
+.marq-in span:nth-child(3n+1){color:var(--sun)}
+.marq-in span:after{content:"✺";margin-left:2.8rem;font-size:.7em;color:var(--orange);vertical-align:middle}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ───────── MANIFESTE ───────── */
+.manifest{background:#fff;padding-block:clamp(5rem,12vw,10rem);text-align:center}
+.manifest p.big{font:900 clamp(2.2rem,5.6vw,5.2rem)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.02em;color:var(--blue);max-width:19ch;margin:1.6rem auto 0}
+.manifest p.big em{color:var(--orange);font-style:italic}
+.manifest .kicker{justify-content:center}
+.manifest .kicker:before{display:none}
+
+/* ───────── FINAL ───────── */
+.final{background:var(--sun);padding-block:clamp(4.5rem,10vw,8rem)}
+.final-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.final .cover{width:min(100%,340px);transform:rotate(-3deg)}
+.final .kicker{color:var(--navy)}
+.final .kicker:before{background:var(--orange)}
+.final .sec-title{color:var(--navy);font-size:clamp(2.2rem,4.6vw,4.2rem)}
+.final .sec-title em{color:var(--orange)}
+.final .copy{color:rgba(34,36,95,.88);margin-top:1.5rem}
+.final .ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.final .btn{border-color:var(--navy);color:var(--navy)}
+.final .btn:hover{background:var(--navy);color:#fff}
+.final .btn.solid{background:var(--navy);color:#fff}
+.final .btn.solid:hover{background:var(--orange);border-color:var(--orange)}
+.final .meta{margin-top:1.6rem;font:700 .62rem "Barlow Condensed",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:rgba(34,36,95,.7)}
+@media(max-width:900px){.final-in{grid-template-columns:1fr}.final .cover{margin-inline:auto}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .rv{opacity:1;transform:none;transition:none}
+  .marq-in{animation:none}
+  .cover,.collage figure{transition:none}
+}
+</style>
+</head>
+
+<body>
+<script src="navbar.js"></script>
+
+<div class="lang-switcher" role="group" aria-label="Language">
+  <button class="lang-btn" data-lang="fr" aria-pressed="false" title="Français">FR</button>
+  <button class="lang-btn" data-lang="en" aria-pressed="false" title="English">EN</button>
+</div>
+
+<!-- ═════ HERO ═════ -->
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker"><span class="en">Kilometre Paris · Our gift</span><span class="fr">Kilometre Paris · Notre cadeau</span></div>
+      <h1>
+        <span class="yr">2027</span>
+        <span class="en">The calendar of the international fashion victim</span>
+        <span class="fr">Le calendrier de l’international fashion victim</span>
+      </h1>
+      <p class="lede">
+        <span class="en">Henri, 12 baskets, 46 fashion weeks. Hang it, plan your travels, follow the trend wherever it is being made.</span>
+        <span class="fr">Henri, 12 paniers, 46 fashion weeks. À accrocher, pour planifier vos voyages et suivre la tendance là où elle se fait.</span>
+      </p>
+      <div class="ctas">
+        <a class="btn solid" href="calendar/Kilometre_Paris_Calendar_2027_A4.pdf" download data-ga="calendar_download_hero">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          <span class="en">Download the calendar</span><span class="fr">Télécharger le calendrier</span>
+        </a>
+        <a class="btn" href="#flip"><span class="en">Flip through</span><span class="fr">Feuilleter</span></a>
+      </div>
+    </div>
+    <div class="cover">
+      <img src="calendar/p-01.jpg" width="910" height="1287" alt="Kilometre Paris calendar 2027 — cover: Henri holding a crocheted basket">
+      <span class="tag"><span class="en">Free · A4 · PDF</span><span class="fr">Gratuit · A4 · PDF</span></span>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll ↓</div>
+</header>
+
+<main>
+
+<!-- ═════ NOTRE CADEAU ═════ -->
+<section class="gift">
+  <div class="wrap gift-in">
+    <div>
+      <div class="kicker rv"><span class="en">01 — Our gift?</span><span class="fr">01 — Notre cadeau ?</span></div>
+      <h2 class="sec-title rv"><span class="en">A <em>calendar.</em></span><span class="fr">Un <em>calendrier.</em></span></h2>
+      <div class="quote rv">
+        <span class="en">Henri, the most handsome muse, gifts us his body and a basket.</span>
+        <span class="fr">Henri, la plus belle des muses, nous offre son corps et un panier.</span>
+      </div>
+      <p class="copy rv" style="margin-top:2rem">
+        <span class="en">Every month, the same man and a different basket: crocheted, striped, embroidered, from a giraffe to a swim club. Twelve pages, twelve small journeys — and under each one, the fashion weeks happening around the world that month.</span>
+        <span class="fr">Chaque mois, le même homme et un panier différent : crocheté, rayé, brodé, de la girafe au swim club. Douze pages, douze petits voyages — et sous chacun, les fashion weeks qui ont lieu dans le monde ce mois-là.</span>
+      </p>
+    </div>
+    <div class="collage rv" aria-hidden="true">
+      <figure><img src="calendar/p-02.jpg" loading="lazy" alt=""></figure>
+      <figure><img src="calendar/p-07.jpg" loading="lazy" alt=""></figure>
+      <figure><img src="calendar/p-11.jpg" loading="lazy" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ FEUILLETER ═════ -->
+<section class="flip" id="flip">
+  <div class="wrap">
+    <div class="flip-head">
+      <div>
+        <div class="kicker rv"><span class="en">02 — Flip through</span><span class="fr">02 — Feuilleter</span></div>
+        <h2 class="sec-title rv"><span class="en">Twelve months,<br><em>46 fashion weeks.</em></span><span class="fr">Douze mois,<br><em>46 fashion weeks.</em></span></h2>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b data-count="46">46</b><span class="en">Fashion weeks</span><span class="fr">Fashion weeks</span></div>
+        <div class="stat"><b data-count="12">12</b><span class="en">Baskets</span><span class="fr">Paniers</span></div>
+        <div class="stat"><b data-count="1">1</b><span class="en">Muse</span><span class="fr">Muse</span></div>
+      </div>
+    </div>
+
+    <div class="viewer">
+      <div>
+        <div class="stage">
+          <button class="arrow" id="prev" type="button" aria-label="Previous page">←</button>
+          <div class="page" id="page" tabindex="0" aria-label="Calendar pages"></div>
+          <button class="arrow" id="next" type="button" aria-label="Next page">→</button>
+        </div>
+      </div>
+      <div class="info" aria-live="polite">
+        <div class="m-name" id="m-name">2027</div>
+        <div class="m-sub" id="m-sub"></div>
+        <ul class="fw-list" id="fw-list"></ul>
+        <p class="fw-note" id="fw-note"></p>
+      </div>
+    </div>
+    <div class="thumbs" id="thumbs" role="tablist" aria-label="Months"></div>
+  </div>
+</section>
+
+<!-- ═════ MARQUEE : les destinations ═════ -->
+<div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div>
+
+<!-- ═════ MANIFESTE ═════ -->
+<section class="manifest">
+  <div class="wrap">
+    <div class="kicker rv"><span class="en">03 — Why a calendar</span><span class="fr">03 — Pourquoi un calendrier</span></div>
+    <p class="big rv">
+      <span class="en">We travel thousands of kilometres to understand the world through <em>what it wears.</em></span>
+      <span class="fr">Nous parcourons des milliers de kilomètres pour comprendre le monde à travers <em>ce qu’il porte.</em></span>
+    </p>
+    <p class="copy rv" style="margin:2.2rem auto 0;text-align:center">
+      <span class="en">Paris, Milan, New York, London have their runways and codes. But the trend doesn’t stop there: we go looking for it in Stockholm, Lagos, Addis Abeba and… wherever the spirit of the times is being made.</span>
+      <span class="fr">Paris, Milan, New York, Londres ont leurs podiums et leurs codes. Mais la tendance ne s’arrête pas là : nous allons la chercher à Stockholm, Lagos, Addis-Abeba et… partout où l’air du temps se fabrique.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ═════ FINAL : TÉLÉCHARGER ═════ -->
+<section class="final" id="download">
+  <div class="wrap final-in">
+    <div class="cover rv"><img src="calendar/p-01.jpg" loading="lazy" width="910" height="1287" alt="Kilometre Paris calendar 2027 cover"></div>
+    <div>
+      <div class="kicker rv"><span class="en">04 — Yours, for free</span><span class="fr">04 — À vous, gratuitement</span></div>
+      <h2 class="sec-title rv"><span class="en">Here is the calendar of the <em>international fashion victim.</em></span><span class="fr">Voici le calendrier de l’<em>international fashion victim.</em></span></h2>
+      <p class="copy rv">
+        <span class="en">Download it, print it on A4, hang it by your desk — and see you at the next fashion week, wherever it is.</span>
+        <span class="fr">Téléchargez-le, imprimez-le en A4, accrochez-le près de votre bureau — et rendez-vous à la prochaine fashion week, où qu’elle soit.</span>
+      </p>
+      <div class="ctas rv">
+        <a class="btn solid" href="calendar/Kilometre_Paris_Calendar_2027_A4.pdf" download data-ga="calendar_download_final">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          <span class="en">Download the calendar</span><span class="fr">Télécharger le calendrier</span>
+        </a>
+        <a class="btn" href="https://kilometre.paris" target="_blank" rel="noopener"><span class="en">Discover the shop</span><span class="fr">Découvrir la boutique</span></a>
+      </div>
+      <p class="meta"><span class="en">PDF · A4 · 13 pages · 9 MB</span><span class="fr">PDF · A4 · 13 pages · 9 Mo</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="footer.js"></script>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ── Langue FR / EN (même clé que les autres pages) ── */
+  var btns = document.querySelectorAll('.lang-btn');
+  function paint(l){
+    btns.forEach(function(b){
+      var on = b.dataset.lang === l;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+  }
+  paint(document.documentElement.lang === 'fr' ? 'fr' : 'en');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      document.documentElement.lang = b.dataset.lang;
+      paint(b.dataset.lang);
+      try{ localStorage.setItem('kmp-lang', b.dataset.lang); }catch(e){}
+      render();
+    });
+  });
+
+  /* ── Données du calendrier (d'après le PDF) ── */
+  var MONTHS = {
+    en:['January','February','March','April','May','June','July','August','September','October','November','December'],
+    fr:['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre']
+  };
+  var FW = [
+    ['Addis-Abeba FW','Milan Men’s FW','Paris Men’s FW','Paris Couture & Haute Couture SS27','Berlin FW'],
+    ['Milan Women’s FW','Hawaii FW','Copenhagen FW','London FW','New York FW'],
+    ['Paris Women’s FW','Madrid FW','Tokyo FW','Lagos FW','Seoul FW','Ukrainian FW','Cracow FW'],
+    ['Reykjavik FW','Monte-Carlo FW','Cape Town FW','Luxembourg FW'],
+    ['Day off — no more fashion'],
+    ['Miami Swimwear FW'],
+    ['Berlin FW','Medellin FW','Paris Couture & Haute Couture','Bangkok FW'],
+    ['Peru FW','Oslo FW'],
+    ['New York FW','London FW','Paris Men’s FW','Milan Men’s FW','Bali FW'],
+    ['Jakarta FW','Tokyo FW','Melbourne FW','Milan Men’s FW','Panama FW','Shanghai FW','Puerto Rico FW','Riyadh FW'],
+    ['Tbilisi FW','Uzbekistan FW','Bahia FW','Tashkent FW'],
+    ['Dar es Salaam FW']
+  ];
+  var NOTE = {
+    en:{0:'Twelve months, one muse, one basket each.',4:'The only month with no fashion week.'},
+    fr:{0:'Douze mois, une muse, un panier chacun.',4:'Le seul mois sans aucune fashion week.'}
+  };
+  var COVER = {en:['2027','The calendar of the international fashion victim'], fr:['2027','Le calendrier de l’international fashion victim']};
+
+  var cur = 0, N = 13;            // 0 = couverture, 1..12 = mois
+  var page = document.getElementById('page'), thumbs = document.getElementById('thumbs');
+  var nameEl = document.getElementById('m-name'), subEl = document.getElementById('m-sub');
+  var listEl = document.getElementById('fw-list'), noteEl = document.getElementById('fw-note');
+
+  for(var i=0;i<N;i++){
+    var im = document.createElement('img');
+    var n = (i+1<10?'0':'')+(i+1);
+    im.src = 'calendar/p-'+n+'.jpg'; im.alt = i===0 ? 'Cover 2027' : MONTHS.en[i-1]+' 2027';
+    im.width = 910; im.height = 1287; if(i>1) im.loading = 'lazy'; im.decoding = 'async';
+    page.appendChild(im);
+    var b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('role','tab'); b.setAttribute('aria-label', i===0?'Cover':MONTHS.en[i-1]);
+    b.innerHTML = '<img src="calendar/p-'+n+'.jpg" alt="" width="56" height="79">';
+    (function(k){ b.addEventListener('click', function(){ go(k); }); })(i);
+    thumbs.appendChild(b);
+  }
+
+  function render(){
+    var l = document.documentElement.lang === 'fr' ? 'fr' : 'en';
+    Array.prototype.forEach.call(page.children, function(el,k){ el.classList.toggle('on', k===cur); });
+    Array.prototype.forEach.call(thumbs.children, function(el,k){
+      el.classList.toggle('on', k===cur); el.setAttribute('aria-selected', String(k===cur));
+    });
+    listEl.innerHTML = '';
+    if(cur===0){
+      nameEl.textContent = COVER[l][0];
+      subEl.textContent = COVER[l][1];
+      var total = FW.reduce(function(a,m){ return a + (m.length===1 && /day off/i.test(m[0]) ? 0 : m.length); },0);
+      noteEl.textContent = NOTE[l][0];
+      [[total, l==='fr'?'fashion weeks dans le monde':'fashion weeks around the world'],
+       [12, l==='fr'?'paniers, un par mois':'baskets, one per month']].forEach(function(r){
+        var li = document.createElement('li'); li.innerHTML = '<i>→</i>'+r[0]+' '+r[1]; listEl.appendChild(li);
+      });
+    }else{
+      var m = cur-1;
+      nameEl.textContent = MONTHS[l][m];
+      subEl.textContent = (l==='fr'?'Fashion weeks du mois':'Fashion weeks this month') + ' · ' + FW[m].filter(function(x){return !/day off/i.test(x);}).length;
+      FW[m].forEach(function(x,k){
+        var li = document.createElement('li');
+        var off = /day off/i.test(x);
+        if(off){ li.className = 'off'; x = l==='fr' ? 'Day off — plus de mode' : x; }
+        li.innerHTML = '<i>'+(off?'☼':(k+1<10?'0':'')+(k+1))+'</i>';
+        li.appendChild(document.createTextNode(x));
+        listEl.appendChild(li);
+      });
+      noteEl.textContent = NOTE[l][m] || '';
+    }
+  }
+  function go(k){ cur = (k+N)%N; render(); }
+  document.getElementById('prev').addEventListener('click', function(){ go(cur-1); });
+  document.getElementById('next').addEventListener('click', function(){ go(cur+1); });
+  page.addEventListener('keydown', function(e){
+    if(e.key==='ArrowLeft'){ e.preventDefault(); go(cur-1); }
+    if(e.key==='ArrowRight'){ e.preventDefault(); go(cur+1); }
+  });
+  /* swipe tactile */
+  var sx = null;
+  page.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
+  page.addEventListener('touchend', function(e){
+    if(sx===null) return; var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if(Math.abs(dx) > 40) go(cur + (dx<0 ? 1 : -1));
+  }, {passive:true});
+  render();
+
+  /* ── Marquee des destinations (liste dédupliquée) ── */
+  var seen = {}, names = [];
+  FW.forEach(function(m){ m.forEach(function(x){
+    if(/day off/i.test(x)) return;
+    var c = x.replace(/ FW$/,'').replace(/ SS27$/,'').replace(/ Swimwear$/,' swimwear');
+    var k = c.toLowerCase(); if(!seen[k]){ seen[k] = 1; names.push(c); }
+  }); });
+  var html = names.map(function(n){ return '<span>'+n.replace(/&/g,'&amp;')+'</span>'; }).join('');
+  document.getElementById('marq').innerHTML = html + html;
+
+  /* ── Révélations + compteurs ── */
+  var els = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+    },{threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  }else{ els.forEach(function(el){ el.classList.add('visible'); }); }
+
+  var cio = ('IntersectionObserver' in window && !reduce) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return; cio.unobserve(e.target);
+      var el = e.target, to = +el.dataset.count, t0 = null;
+      (function tick(t){ if(!t0) t0 = t; var p = Math.min((t-t0)/1200,1);
+        el.textContent = Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); })(performance.now());
+    });
+  },{threshold:.6}) : null;
+  if(cio) document.querySelectorAll('[data-count]').forEach(function(el){ el.textContent = '0'; cio.observe(el); });
+
+  /* ── Suivi GA des téléchargements ── */
+  document.querySelectorAll('[data-ga]').forEach(function(a){
+    a.addEventListener('click', function(){ try{ gtag('event','calendar_download',{link_id:a.dataset.ga}); }catch(e){} });
+  });
+})();
+</script>
+
+</body>
+</html>
